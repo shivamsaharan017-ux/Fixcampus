@@ -1,0 +1,25 @@
+:root {
+  --color-primary: #1E293B;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #334155;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #5EE0A0;
+  --color-on-accent: #0B2118;
+  --color-background: #0B1220;
+  --color-foreground: #EFF6FB;
+  --color-card: #192438;
+  --color-card-foreground: #EFF6FB;
+  --color-muted: #273448;
+  --color-muted-foreground: #A0B0C2;
+  --color-border: #475569;
+  --color-destructive: #F07882;
+  --color-ring: #5EE0A0;
+  --font-heading: "Fira Code", monospace;
+  --font-body: "Fira Sans", sans-serif;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+}
